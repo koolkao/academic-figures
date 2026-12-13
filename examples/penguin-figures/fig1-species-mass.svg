@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7.0in" height="3.6in" viewBox="0 0 504 259.2">
+  <rect x="0" y="0" width="504" height="259.2" fill="#FFFFFF"/>
+
+  <!-- Main Header -->
+  <text x="16" y="22" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#191919">Body Mass and Sample Composition Across Three Penguin Species (n = 342)</text>
+  <line x1="16" y1="29" x2="488" y2="29" stroke="#D0D0D0" stroke-width="0.8"/>
+
+  <!-- Panel A: Mean body mass -->
+  <text x="16" y="48" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#191919">A. Mean Body Mass (g, +/- 1 SD)</text>
+  <text x="16" y="62" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#191919">Conclusion: Gentoo averages 5076 g (+1375 g vs. Adelie)</text>
+
+  <!-- Panel A axes (x: 90 to 250 = 0 to 6000 g -> 160 pt / 6000 g) -->
+  <line x1="90" y1="80" x2="90" y2="205" stroke="#191919" stroke-width="0.9"/>
+  <line x1="90" y1="205" x2="250" y2="205" stroke="#191919" stroke-width="0.9"/>
+  <line x1="143.3" y1="80" x2="143.3" y2="205" stroke="#E0E0E0" stroke-width="0.6"/>
+  <line x1="196.7" y1="80" x2="196.7" y2="205" stroke="#E0E0E0" stroke-width="0.6"/>
+  <line x1="250" y1="80" x2="250" y2="205" stroke="#E0E0E0" stroke-width="0.6"/>
+
+  <!-- Panel A ticks -->
+  <text x="90" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">0</text>
+  <text x="143.3" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">2000</text>
+  <text x="196.7" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">4000</text>
+  <text x="250" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">6000</text>
+  <text x="170" y="236" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#191919">Mean body mass (g)</text>
+
+  <!-- Gentoo: 5076 g -> x = 90 + 135.4 = 225.4 -->
+  <text x="82" y="106" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Gentoo</text>
+  <line x1="212" y1="103" x2="238.8" y2="103" stroke="#009E73" stroke-width="1.8"/>
+  <polygon points="225.4,97 220.4,107 230.4,107" fill="#009E73"/>
+  <text x="244" y="106" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">5076 g</text>
+
+  <!-- Chinstrap: 3733 g -> x = 90 + 99.5 = 189.5 -->
+  <text x="82" y="146" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Chinstrap</text>
+  <line x1="179.3" y1="143" x2="199.7" y2="143" stroke="#D55E00" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <rect x="185" y="138.5" width="9" height="9" fill="#D55E00"/>
+  <text x="206" y="146" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">3733 g</text>
+
+  <!-- Adelie: 3701 g -> x = 90 + 98.7 = 188.7 -->
+  <text x="82" y="186" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Adelie</text>
+  <line x1="176.5" y1="183" x2="200.9" y2="183" stroke="#0072B2" stroke-width="1.8"/>
+  <circle cx="188.7" cy="183" r="4.5" fill="#0072B2"/>
+  <text x="206" y="186" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">3701 g</text>
+
+  <!-- Panel B: Sample share (%) -->
+  <text x="292" y="48" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#191919">B. Sample Share (%)</text>
+  <text x="292" y="62" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#191919">Conclusion: Adelie is largest (44.2%)</text>
+
+  <!-- Panel B axes (x: 342 to 462 = 0% to 100% -> 120 pt / 100%) -->
+  <line x1="342" y1="80" x2="342" y2="205" stroke="#191919" stroke-width="0.9"/>
+  <line x1="342" y1="205" x2="462" y2="205" stroke="#191919" stroke-width="0.9"/>
+  <line x1="402" y1="80" x2="402" y2="205" stroke="#E0E0E0" stroke-width="0.6"/>
+  <line x1="462" y1="80" x2="462" y2="205" stroke="#E0E0E0" stroke-width="0.6"/>
+
+  <text x="342" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">0%</text>
+  <text x="402" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">50%</text>
+  <text x="462" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">100%</text>
+  <text x="402" y="236" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#191919">Share of sample (%)</text>
+
+  <!-- Gentoo 36.0% -> width 43.2 -->
+  <text x="335" y="106" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Gentoo</text>
+  <rect x="342" y="95" width="43.2" height="16" fill="#009E73"/>
+  <text x="392" y="106" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">36.0%</text>
+
+  <!-- Chinstrap 19.9% -> width 23.9 -->
+  <text x="335" y="146" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Chinstrap</text>
+  <rect x="342" y="135" width="23.9" height="16" fill="#D55E00"/>
+  <text x="372" y="146" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">19.9%</text>
+
+  <!-- Adelie 44.2% -> width 53.0 -->
+  <text x="335" y="186" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#191919">Adelie</text>
+  <rect x="342" y="175" width="53.0" height="16" fill="#0072B2"/>
+  <text x="402" y="186" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#191919">44.2%</text>
+
+  <!-- Provenance footer (non-path) -->
+  <text x="16" y="252" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#666666">DATA: [measured data] Complete body-mass records (n = 342)</text>
+</svg>

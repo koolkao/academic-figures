@@ -1,0 +1,5 @@
+# Banned or stale terms that must not appear in rendered figures or captions
+naive
+toy
+unfaithful
+comparator

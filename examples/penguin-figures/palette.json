@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "Adelie": {
+      "hex": "#0072B2",
+      "cue": "solid circle"
+    },
+    "Chinstrap": {
+      "hex": "#D55E00",
+      "cue": "dashed square"
+    },
+    "Gentoo": {
+      "hex": "#009E73",
+      "cue": "dotted triangle"
+    }
+  },
+  "neutral_ink": "#191919",
+  "icon_gray": "#3A3A3A",
+  "background": "#FFFFFF"
+}

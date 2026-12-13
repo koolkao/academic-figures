@@ -1,0 +1,10 @@
+{
+  "N01": {"quantity": "Total measured penguins", "value": "342", "units": "count", "source": "D01"},
+  "N02": {"quantity": "Adelie mean body mass", "value": "3701", "units": "g", "source": "D01"},
+  "N03": {"quantity": "Chinstrap mean body mass", "value": "3733", "units": "g", "source": "D01"},
+  "N04": {"quantity": "Gentoo mean body mass", "value": "5076", "units": "g", "source": "D01"},
+  "N05": {"quantity": "Gentoo minus Adelie difference", "value": "1375", "units": "g", "source": "D01"},
+  "N06": {"quantity": "Adelie sample share", "value": "44.2%", "units": "%", "source": "D01"},
+  "N07": {"quantity": "Gentoo sample share", "value": "36.0%", "units": "%", "source": "D01"},
+  "N08": {"quantity": "Chinstrap sample share", "value": "19.9%", "units": "%", "source": "D01"}
+}
