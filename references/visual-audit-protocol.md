@@ -23,6 +23,7 @@ print size.
 | Decimals where percentages belong on shares | **Yes** (`DAT-02`) | Confirm unit clarity (`%`, odds, signed bias) |
 | Provenance tags (`[measured data]` vs. `[conceptual schematic]`) | **Yes** (`PRV-01`, `PRV-02`) | Confirm schematics never masquerade as data |
 | Ambiguous icons, indistinguishable series, wrong endpoint label, blur/redaction eating text, math spacing (`∑ ∏ ∫`), 5-second hierarchy | No | **Yes** — visual & semantic inspection |
+| **Image ↔ caption ↔ referring-prose triangulation** (panel letters, effect direction, cited numbers, companion table rows) | No | **Yes** — inspect rendered image alongside full caption and all body sentences referencing the figure |
 
 ## 2. Fresh-context proofread workflow
 
@@ -31,9 +32,13 @@ When auditing finished figures before submission or sharing:
 1. **Render at final print size** (e.g., 180 mm / 7.0 in wide PNG at 300 dpi, or a contact sheet
    grouping all figures for cross-figure comparison).
 2. **Run `scripts/check_figures.py` first** and resolve every mechanical `FAIL`.
-3. **Inspect the rendered images directly** (ideally in a fresh subagent or second review pass
-   that receives the rendered images, `figure-specs.md`, `data-manifest.md`, and this rubric —
-   without drafting rationalizations).
+3. **Inspect the rendered images directly — with full caption and referring prose** (ideally in a
+   fresh subagent or second review pass that receives the rendered images, their full captions,
+   every manuscript body-text sentence referencing each figure, `figure-specs.md`,
+   `data-manifest.md`, and this rubric — without drafting rationalizations). Triangulating the
+   rendered graphic against both caption and referring body text catches misassigned panel letters
+   (`Fig. 2B` vs. `2C`), inverted direction claims, and stale prose numbers that checking a figure
+   in isolation misses.
 4. **In text-only mode** (when rendered image files are not supplied), audit specs, data bindings,
    palette consistency, and captions, and explicitly mark all image-only items **`[visual-audit]`**
    rather than guessing.
@@ -88,9 +93,12 @@ Open each figure at 100% print width and record concrete evidence in `figure-aud
 17. **Empirical boundary & endpoint naming:** Does every panel declare `[measured data]`,
     `[simulation]`, `[model prediction]`, or `[conceptual schematic]`? Are planned parts dashed,
     non-scaled drawings marked `"not to scale"`, and exact physical/statistical endpoints named?
-18. **Caption & manuscript parity:** Does every number, condition, baseline (`k of n; baseline m
-    of n`), and verbatim criterion in the caption match `data-manifest.md` and the current
-    manuscript?
+18. **Image ↔ caption ↔ referring-prose triangulation:** Inspect the rendered image side-by-side
+    with **both** its full caption **and** every body-text sentence that references it (`"Figure 2A
+    shows…"`, `"Fig. 3"`). Confirm that panel letters, effect directions, sample sizes, conditions,
+    baselines (`k of n; baseline m of n`), verbatim criteria, and cited numbers agree across all
+    three surfaces and `data-manifest.md`. When a figure summarizes or parallels a manuscript table,
+    spot-check the corresponding table rows row-by-row for parity.
 
 ## 4. Audit verdict tiers
 
@@ -100,5 +108,6 @@ Assign one mutually exclusive verdict per figure (and overall):
   inclusion or collaborator sharing.
 - **`REVISE`** — Minor or moderate layout/typography/contrast fixes needed; regenerate from script
   and re-check.
-- **`DEFECT — HOLD`** — Wrong/stale number, mislabelled endpoint, unverified data, hidden missing
-  data, or missing provenance; **do not include or share** until regenerated and re-verified.
+- **`DEFECT — HOLD`** — Wrong/stale number, image/caption/body-text contradiction, mislabelled
+  endpoint, unverified data, hidden missing data, or missing provenance; **do not include or share**
+  until regenerated and re-verified.

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.1 (2026-12-16) — Image ↔ caption ↔ referring-prose triangulation
+
+- **Multimodal visual audit protocol (`SKILL.md`, `references/visual-audit-protocol.md`,
+  `templates/figure-audit.md`, `examples/penguin-figures/figure-audit.md`, `README.md`):** upgraded
+  the fresh-context proofread workflow and checklist item #18 to explicitly triangulate each
+  rendered figure against **both** its full caption **and** every manuscript body sentence referring
+  to it (panel letters, effect direction, sample sizes, conditions, baselines, cited numbers, plus
+  row-by-row parity with companion tables), treating image/caption/body contradictions as
+  `DEFECT — HOLD`.
+
 ## 0.1.0 (2026-12-13) — Initial release
 
 - **Core skill (`SKILL.md`):** tool-neutral figure specification, data-provenance locking,

@@ -1,6 +1,6 @@
 ---
 name: academic-figures
-version: 0.1.0
+version: 0.1.1
 description: |
   Use when designing, specifying, auditing, or checking publication figures for academic and
   scientific manuscripts, preprints, or companion visual deliverables. Produces tool-neutral
@@ -115,10 +115,11 @@ manuscript figure suite gets structured specs, a data manifest, automated checks
    Fix every `FAIL` and review every `WARN` (suppress verified exceptions only with `--accept` and
    document why in `figure-audit.md`).
 5. **Run the multimodal visual audit (`figure-audit.md`).** Open every rendered PNG/SVG/PDF at
-   final print size (or contact sheet) — ideally in a fresh subagent — and run the 5-second test
-   and 18-point checklist in `references/visual-audit-protocol.md`. Fix overlaps, label order,
-   clipping, icon clarity, or stale text, then regenerate and re-check in lock-step with the
-   manuscript.
+   final print size (or contact sheet) alongside its full caption and every manuscript sentence
+   referring to it — ideally in a fresh subagent — and run the 5-second test, **image ↔ caption ↔
+   referring-prose triangulation**, and 18-point checklist in `references/visual-audit-protocol.md`.
+   Fix overlaps, label order, clipping, icon clarity, or text/image mismatches, then regenerate and
+   re-check in lock-step with the manuscript.
 
 ## Output artifacts
 

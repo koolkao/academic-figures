@@ -22,9 +22,10 @@ Part of the companion academic skill suite alongside
   internal file paths on figures, banned/stale terms (`glossary.txt`), cryptic `(4)` codes, and
   US spelling.
 - **Multimodal visual audit protocol (`references/visual-audit-protocol.md`):** pairs automated
-  checks with a 5-second focal hierarchy test and an 18-point print-size visual proofread for
-  semantic and perceptual defects code cannot see (curve-to-label order, icon recognizability,
-  arrowhead clarity, math operator spacing).
+  checks with a 5-second focal hierarchy test, **image ↔ caption ↔ referring-prose triangulation**,
+  and an 18-point print-size visual proofread for semantic and perceptual defects code cannot see
+  (curve-to-label order, icon recognizability, arrowhead clarity, math operator spacing, panel-letter
+  or prose contradictions).
 - **Rendering-stack handoff (`references/rendering-stacks.md`):** concrete implementation patterns
   for **Python (`matplotlib`) + vector SVG/diagramming** (primary) and **R (`ggplot2`, secondary)**.
 

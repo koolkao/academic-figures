@@ -2,7 +2,7 @@
 
 ## Audit Scope
 
-- Audited artifacts: `<list exact files inspected>`
+- Audited artifacts: `<list exact files inspected, including rendered images, captions, and referring manuscript excerpts>`
 - Mode: `<Automated + Multimodal visual proofread | Text-only spec audit>`
 - Proof scale: `<100% print width (e.g., 7.0 in / 180 mm)>`
 - Overall verdict: `<PASS | REVISE | DEFECT — HOLD>`
@@ -36,7 +36,7 @@ Mark each item `PASS`, `FIX`, `N/A`, or `[visual-audit]` (when no rendered image
 | 15 | All `R × C` grid cells and marker/CI asymmetries explained | | |
 | 16 | Reader's units (`%`, odds, signed bias) and `"reported ..."` real-world anchors | | |
 | 17 | Empirical provenance tags, dashed planned parts, exact endpoint names | | |
-| 18 | Caption & manuscript number/criterion parity | | |
+| 18 | Image ↔ caption ↔ referring-prose triangulation (panel letters, direction, numbers, companion table rows) | | |
 
 ## Defects & Fixes
 

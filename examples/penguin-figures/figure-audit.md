@@ -35,7 +35,7 @@
 | 15 | All `R × C` grid cells and marker/CI asymmetries explained | PASS | All 3 species present with ±1 SD intervals. |
 | 16 | Reader's units (`%`, odds, signed bias) and `"reported ..."` real-world anchors | PASS | Shares rendered as `%` (`44.2%`, `36.0%`, `19.9%`). |
 | 17 | Empirical provenance tags, dashed planned parts, exact endpoint names | PASS | `[measured data]` tagged in footer and caption. |
-| 18 | Caption & manuscript number/criterion parity | PASS | Every value matches `numbers.json` (`N01`–`N08`) verbatim. |
+| 18 | Image ↔ caption ↔ referring-prose triangulation (panel letters, direction, numbers, companion table rows) | PASS | Every plotted value, panel letter, and direction matches caption and `numbers.json` (`N01`–`N08`) verbatim (standalone figure example; no external manuscript text). |
 
 ## Defects & Fixes
 
